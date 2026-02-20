@@ -1,0 +1,15 @@
+Planning_1 6 2
+Homework_2 16 5
+Coding_3 1 1
+Cleaning_4 10 3
+Studying_5 10 3
+Call_6 7 1
+Call_7 9 3
+Cleaning_8 12 5
+Call_9 13 4
+Studying_10 1 1
+Project_11 9 4
+Homework_12 7 3
+Call_13 10 4
+Report_14 5 2
+Workout_15 1 1

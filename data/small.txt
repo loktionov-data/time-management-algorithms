@@ -1,0 +1,10 @@
+Meeting_1 3 1
+Presentation_2 4 1
+Report_3 5 5
+Presentation_4 2 1
+Workout_5 3 3
+Presentation_6 14 5
+Shopping_7 12 4
+Homework_8 3 3
+Cleaning_9 2 1
+Project_10 4 1
