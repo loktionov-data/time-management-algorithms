@@ -1,7 +1,6 @@
 # Timemanager
 
-**Zdrojový kód:** https://gitlab.fel.cvut.cz/loktiyur/timemanagement  
-**Použitý commit:** 583932eecf6459b3c17d6045a429ffc2a41be414
+This is my university semstral project made for comparing two algorithms: greedy and dynamic programming for planning timetable
 
 ## Vstup
 
